@@ -1,71 +1,102 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-body{
+body {
     font-family: "Poppins", sans-serif;
     background: linear-gradient(135deg, #dbeafe, #ffffff);
+    /* Center the profile card vertically and horizontally */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
 }
 
-.hero{
-    height: 100vh;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    flex-direction:column;
+/* Card Container */
+.profile-card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
 }
 
-/* Profile pic */
-.profile-image{
-    width:180px;
-    height:180px;
+/* Profile Pic */
+.profile-image {
+    width: 160px;
+    height: 160px;
     border-radius: 50%;
     object-fit: cover;
-    border: 4px solid white;
+    border: 4px solid #2563eb;
+    box-shadow: 0 4px 15px rgba(37, 99, 235, 0.2);
 }
 
-/* Style the Name */
-.hero h1{
-    font-size: 3rem;
-    margin-top: 20px;
+/* Typography Styling */
+.profile-card h1 {
+    font-size: 2rem;
+    margin-top: 18px;
+    color: #1e293b;
 }
-.hero p{
-    margin-top: 12px;
-    color: #555;
-    font-size: 1.1rem;
+.tagline {
+    margin-top: 8px;
+    color: #64748b;
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+/* Icons Designing & alignment */
+.social-links {
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px 40px;
+    width: 100%;
+    max-width: 260px;
+    justify-items: center;
+}
+.social-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 26px;
+    transition: transform 0.3s ease, color 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: #f8fafc;
+}
+.social-links a:hover {
+    color: #2563eb;
+    background-color: #eff6ff;
+    transform: translateY(-4px);
 }
 
 /* Button Styling */
-.btn{
-    margin-top: 25px;
-    padding: 12px 28px;
+.btn {
+    margin-top: 28px;
+    padding: 12px 32px;
     border: none;
-    border-radius: 8px;
+    border-radius: 10px;
     background-color: #2563eb;
     color: white;
-    font-size: 16px;
+    font-size: 15px;
+    font-weight: 500;
     cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+    width: 100%;
+    max-width: 240px;
 }
-.btn:hover{
+.btn:hover {
     background-color: #1d4ed8;
-}
-
-/* Icons Styling */
-.social-links{
-    margin-top: 25px;
-    gap: 25px;
-    display: flex;
-    justify-content: center;
-}
-.social-links a{
-    text-decoration: none;
-    color: #333;
-    font-size: 28px;
-    transition: 0.7s;
-}
-.social-links a:hover{
-    color: #2563eb;
-    transform: translateY(-5px);
+    transform: translateY(-2px);
 }
