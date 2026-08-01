@@ -51,3 +51,21 @@ body{
 .btn:hover{
     background-color: #1d4ed8;
 }
+
+/* Icons Styling */
+.social-links{
+    margin-top: 25px;
+    gap: 25px;
+    display: flex;
+    justify-content: center;
+}
+.social-links a{
+    text-decoration: none;
+    color: #333;
+    font-size: 28px;
+    transition: 0.7s;
+}
+.social-links a:hover{
+    color: #2563eb;
+    transform: translateY(-5px);
+}
