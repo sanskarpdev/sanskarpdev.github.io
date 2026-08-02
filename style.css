@@ -154,3 +154,19 @@ body {
     box-shadow:
         0 10px 20px rgba(37,99,235,.35);
 }
+
+/* Theme button */
+.theme-toggle{
+    align-self: flex-end;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 20px;
+    background: #eff6ff;
+    transition: 0.3s;
+}
+.theme-toggle:hover{
+    transform: rotate(25deg);
+}
