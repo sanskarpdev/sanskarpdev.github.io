@@ -170,3 +170,16 @@ body {
 .theme-toggle:hover{
     transform: rotate(25deg);
 }
+
+/* DARK Theme */
+body.dark-theme{
+    --background-start: #0f172a;
+    --background-end: #1e293b;
+    --card-background: rgba(30,41,59,.82);
+    --text-color: #f8fafc;
+    --secondary-text: #cbd5e1;
+    --icon-background: rgba(51,65,85,.8);
+    --border-color: rgba(255,255,255,.12);
+    --shadow:
+        0 15px 35px rgba(0,0,0,.35);
+}
