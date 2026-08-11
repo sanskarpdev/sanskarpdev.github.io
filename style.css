@@ -47,6 +47,7 @@ body {
     align-items: center;
     text-align: center;
     transition: transform 0.35s ease, box-shadow 0.35s ease;
+    animation: cardEntrance 0.8s ease-out;
 }
 .profile-card:hover {
     transform: translateY(-6px);
@@ -70,7 +71,7 @@ body {
 
 /* Typography Styling */
 .profile-card h1 {
-    font-size: 2rem;
+    font-size:clamp(1.7rem, 5vw, 2rem);
     margin-top: 18px;
     color: var(--text-color);
 }
@@ -202,4 +203,41 @@ body.dark-theme {
 body.dark-theme .social-links a:has(.fa-github):hover {
     color: #ffffff;
     background: rgba(255, 255, 255, 0.15);
+}
+
+/* All Display Size */
+@media (max-width: 600px) {
+    .profile-card{
+    padding: 32px 20px;
+}
+    .profile-image{
+    width: 130px;
+    height: 130px;
+}
+    .social-links{
+    gap: 14px 25px;
+}
+    .btn{
+    max-width: 280px;
+}
+}
+
+/* Animation Stages */
+@keyframes cardEntrance{
+    from{
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce){
+    *{
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
 }
