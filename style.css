@@ -84,6 +84,7 @@ body {
         transform 0.5s ease,
         box-shadow 0.5s ease;
 }
+
 @media (hover: hover) {
     .profile-image:hover {
         transform: scale(1.05);
@@ -139,6 +140,7 @@ body {
         background 0.3s ease,
         box-shadow 0.4s ease;
 }
+
 .social-links a i {
     transition:
         transform 0.45s ease;
@@ -168,6 +170,7 @@ body {
     box-shadow:
         0 10px 22px rgba(36, 41, 46, 0.20);
 }
+
 /* LinkedIn */
 .social-links a:has(.fa-linkedin-in):hover {
     color: #0077b5;
@@ -175,6 +178,7 @@ body {
     box-shadow:
         0 10px 22px rgba(0, 119, 181, 0.25);
 }
+
 /* Instagram */
 .social-links a:has(.fa-instagram):hover {
     color: #e4405f;
@@ -182,6 +186,7 @@ body {
     box-shadow:
         0 10px 22px rgba(228, 64, 95, 0.25);
 }
+
 /* Discord */
 .social-links a:has(.fa-discord):hover {
     color: #5865f2;
@@ -189,6 +194,7 @@ body {
     box-shadow:
         0 10px 22px rgba(88, 101, 242, 0.25);
 }
+
 /* Spotify */
 .social-links a:has(.fa-spotify):hover {
     color: #1db954;
@@ -196,6 +202,7 @@ body {
     box-shadow:
         0 10px 22px rgba(29, 185, 84, 0.25);
 }
+
 /* Gmail */
 .social-links a:has(.fa-envelope):hover {
     color: #ea4335;
@@ -236,6 +243,7 @@ body {
             0 10px 22px rgba(37, 99, 235, 0.30);
     }
 }
+
 
 /* Resume keyboard focus */
 .btn:focus-visible {
@@ -289,6 +297,7 @@ body.dark-theme {
     --shadow:
         0 15px 35px rgba(0, 0, 0, 0.35);
 }
+
 /* Dark mode GitHub */
 body.dark-theme
 .social-links a:has(.fa-github):hover {
@@ -302,13 +311,16 @@ body.dark-theme
     .profile-card {
         padding: 32px 20px;
     }
+
     .profile-image {
         width: 130px;
         height: 130px;
     }
+
     .social-links {
         gap: 14px 25px;
     }
+
     .btn {
         max-width: 280px;
     }
@@ -320,6 +332,7 @@ body.dark-theme
     from {
         opacity: 0;
     }
+
     to {
         opacity: 1;
     }
